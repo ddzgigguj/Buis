@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МАКА — Кафе, Юрта-Ночлег | Каркыра, Иссык-Куль</title>
+    <meta name="description" content="МАКА — уютное кафе с национальной кухней и ночлег в настоящей юрте. Каркыра, Тюпский район, Иссык-Кульская область, Кыргызстан.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">МАКА</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link" data-ru="Главная" data-en="Home">Главная</a></li>
+                <li><a href="#about" class="nav-link" data-ru="О нас" data-en="About">О нас</a></li>
+                <li><a href="#menu" class="nav-link" data-ru="Меню" data-en="Menu">Меню</a></li>
+                <li><a href="#yurt" class="nav-link" data-ru="Юрта-Ночлег" data-en="Yurt Stay">Юрта-Ночлег</a></li>
+                <li><a href="#contact" class="nav-link" data-ru="Контакты" data-en="Contact">Контакты</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="lang-btn" id="lang-toggle" onclick="toggleLanguage()">EN</button>
+                <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">МАКА</h1>
+            <p class="hero-subtitle" data-ru="Вкус кочевой жизни у подножия гор" data-en="Taste of nomadic life at the foot of the mountains">Вкус кочевой жизни у подножия гор</p>
+            <p class="hero-location" data-ru="Каркыра • Тюпский район • Иссык-Куль" data-en="Karkyra • Tyup District • Issyk-Kul">Каркыра • Тюпский район • Иссык-Куль</p>
+            <a href="#menu" class="hero-btn" data-ru="Посмотреть меню" data-en="View Menu">Посмотреть меню</a>
+        </div>
+        <div class="hero-scroll">
+            <span data-ru="Прокрутите вниз" data-en="Scroll down">Прокрутите вниз</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title" data-ru="Добро пожаловать в МАКА" data-en="Welcome to MAKA">Добро пожаловать в МАКА</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-ru="МАКА — это уютное место на трассе рядом с Каркырой, где встречаются путешественники со всего мира. Мы предлагаем вкусную домашнюю кухню, тёплое гостеприимство и уникальный опыт ночёвки в настоящей кыргызской юрте." data-en="MAKA is a cozy spot on the road near Karkyra, where travelers from all over the world meet. We offer delicious homemade cuisine, warm hospitality, and a unique experience of staying in an authentic Kyrgyz yurt.">МАКА — это уютное место на трассе рядом с Каркырой, где встречаются путешественники со всего мира. Мы предлагаем вкусную домашнюю кухню, тёплое гостеприимство и уникальный опыт ночёвки в настоящей кыргызской юрте.</p>
+                    <p data-ru="Расположенные на живописной дороге между Иссык-Кулем и Казахстаном, мы — идеальная остановка для тех, кто хочет отдохнуть, поесть и насладиться природой Тянь-Шаня." data-en="Located on the scenic road between Issyk-Kul and Kazakhstan, we are the perfect stop for those who want to rest, eat, and enjoy the nature of the Tian Shan mountains.">Расположенные на живописной дороге между Иссык-Кулем и Казахстаном, мы — идеальная остановка для тех, кто хочет отдохнуть, поесть и насладиться природой Тянь-Шаня.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">&#127869;</div>
+                        <h3 data-ru="Домашняя кухня" data-en="Home Cooking">Домашняя кухня</h3>
+                        <p data-ru="Традиционные блюда из свежих продуктов" data-en="Traditional dishes from fresh ingredients">Традиционные блюда из свежих продуктов</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">&#9978;</div>
+                        <h3 data-ru="Юрта-Ночлег" data-en="Yurt Stay">Юрта-Ночлег</h3>
+                        <p data-ru="Аутентичный кочевой опыт" data-en="Authentic nomadic experience">Аутентичный кочевой опыт</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">&#127956;</div>
+                        <h3 data-ru="Горы Тянь-Шаня" data-en="Tian Shan Mountains">Горы Тянь-Шаня</h3>
+                        <p data-ru="Потрясающие виды вокруг" data-en="Stunning views all around">Потрясающие виды вокруг</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title" data-ru="Наше Меню" data-en="Our Menu">Наше Меню</h2>
+            <p class="section-subtitle" data-ru="Традиционная кыргызская и домашняя кухня" data-en="Traditional Kyrgyz and homemade cuisine">Традиционная кыргызская и домашняя кухня</p>
+            
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <!-- Hot Dishes -->
+                <div class="menu-category">
+                    <h3 class="category-title" data-ru="&#128293; Горячие блюда" data-en="&#128293; Hot Dishes">&#128293; Горячие блюда</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Бешбармак" data-en="Beshbarmak (national meat dish)">Бешбармак</span>
+                                <span class="item-desc" data-ru="Национальное блюдо из мяса и теста" data-en="National dish of meat and pasta">Национальное блюдо из мяса и теста</span>
+                            </div>
+                            <span class="item-price">350 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Лагман" data-en="Lagman (noodle soup)">Лагман</span>
+                                <span class="item-desc" data-ru="Домашняя лапша с овощами и мясом" data-en="Homemade noodles with vegetables and meat">Домашняя лапша с овощами и мясом</span>
+                            </div>
+                            <span class="item-price">200 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Плов" data-en="Plov (pilaf)">Плов</span>
+                                <span class="item-desc" data-ru="Рис с мясом, морковью и специями" data-en="Rice with meat, carrots and spices">Рис с мясом, морковью и специями</span>
+                            </div>
+                            <span class="item-price">220 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Куурдак" data-en="Kuurdak (fried meat)">Куурдак</span>
+                                <span class="item-desc" data-ru="Жареное мясо с картофелем" data-en="Fried meat with potatoes">Жареное мясо с картофелем</span>
+                            </div>
+                            <span class="item-price">250 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Манты" data-en="Manty (steamed dumplings)">Манты</span>
+                                <span class="item-desc" data-ru="Паровые пельмени с мясом (5 шт)" data-en="Steamed dumplings with meat (5 pcs)">Паровые пельмени с мясом (5 шт)</span>
+                            </div>
+                            <span class="item-price">180 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Шорпо" data-en="Shorpo (meat broth)">Шорпо</span>
+                                <span class="item-desc" data-ru="Наваристый мясной бульон" data-en="Rich meat broth">Наваристый мясной бульон</span>
+                            </div>
+                            <span class="item-price">180 сом</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks & Sides -->
+                <div class="menu-category">
+                    <h3 class="category-title" data-ru="&#129386; Закуски и гарниры" data-en="&#129386; Snacks & Sides">&#129386; Закуски и гарниры</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Самса" data-en="Samsa (meat pastry)">Самса</span>
+                                <span class="item-desc" data-ru="Слоёный пирожок с мясом" data-en="Puff pastry with meat">Слоёный пирожок с мясом</span>
+                            </div>
+                            <span class="item-price">80 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Салат сезонный" data-en="Seasonal salad">Салат сезонный</span>
+                                <span class="item-desc" data-ru="Свежие овощи с зеленью" data-en="Fresh vegetables with herbs">Свежие овощи с зеленью</span>
+                            </div>
+                            <span class="item-price">100 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Лепёшка" data-en="Lepyoshka (flatbread)">Лепёшка</span>
+                                <span class="item-desc" data-ru="Свежая домашняя лепёшка" data-en="Fresh homemade flatbread">Свежая домашняя лепёшка</span>
+                            </div>
+                            <span class="item-price">50 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Боорсоки" data-en="Boorsok (fried bread)">Боорсоки</span>
+                                <span class="item-desc" data-ru="Жареные кусочки теста (порция)" data-en="Fried dough pieces (portion)">Жареные кусочки теста (порция)</span>
+                            </div>
+                            <span class="item-price">70 сом</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-category">
+                    <h3 class="category-title" data-ru="&#9749; Напитки" data-en="&#9749; Drinks">&#9749; Напитки</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Чай (чайник)" data-en="Tea (teapot)">Чай (чайник)</span>
+                                <span class="item-desc" data-ru="Чёрный или зелёный" data-en="Black or green">Чёрный или зелёный</span>
+                            </div>
+                            <span class="item-price">80 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Кумыс" data-en="Kumys (mare's milk)">Кумыс</span>
+                                <span class="item-desc" data-ru="Традиционный напиток из кобыльего молока" data-en="Traditional fermented mare's milk drink">Традиционный напиток из кобыльего молока</span>
+                            </div>
+                            <span class="item-price">100 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Максым / Шоро" data-en="Maksym / Shoro">Максым / Шоро</span>
+                                <span class="item-desc" data-ru="Национальный прохладительный напиток" data-en="National refreshing drink">Национальный прохладительный напиток</span>
+                            </div>
+                            <span class="item-price">60 сом</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <span class="item-name" data-ru="Компот домашний" data-en="Homemade kompot">Компот домашний</span>
+                                <span class="item-desc" data-ru="Из свежих фруктов и ягод" data-en="From fresh fruits and berries">Из свежих фруктов и ягод</span>
+                            </div>
+                            <span class="item-price">50 сом</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yurt Stay Section -->
+    <section class="section yurt-section" id="yurt">
+        <div class="container">
+            <h2 class="section-title" data-ru="Ночлег в Юрте" data-en="Yurt Stay">Ночлег в Юрте</h2>
+            <p class="section-subtitle" data-ru="Уникальный опыт кочевой жизни" data-en="A unique nomadic life experience">Уникальный опыт кочевой жизни</p>
+            
+            <div class="yurt-grid">
+                <div class="yurt-info">
+                    <div class="yurt-image">
+                        <div class="yurt-placeholder">
+                            <span>&#9978;</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="yurt-details">
+                    <h3 data-ru="Что включено:" data-en="What's included:">Что включено:</h3>
+                    <ul class="yurt-features-list">
+                        <li data-ru="&#10003; Настоящая кыргызская юрта с традиционным убранством" data-en="&#10003; Authentic Kyrgyz yurt with traditional decor">&#10003; Настоящая кыргызская юрта с традиционным убранством</li>
+                        <li data-ru="&#10003; Тёплые одеяла и матрасы (тошоки)" data-en="&#10003; Warm blankets and mattresses (toshoks)">&#10003; Тёплые одеяла и матрасы (тошоки)</li>
+                        <li data-ru="&#10003; Вечерний чай с боорсоками" data-en="&#10003; Evening tea with boorsoks">&#10003; Вечерний чай с боорсоками</li>
+                        <li data-ru="&#10003; Завтрак (лепёшка, каймак, чай)" data-en="&#10003; Breakfast (flatbread, kaymak, tea)">&#10003; Завтрак (лепёшка, каймак, чай)</li>
+                        <li data-ru="&#10003; Потрясающий вид на горы" data-en="&#10003; Stunning mountain views">&#10003; Потрясающий вид на горы</li>
+                        <li data-ru="&#10003; Тишина и чистый горный воздух" data-en="&#10003; Silence and clean mountain air">&#10003; Тишина и чистый горный воздух</li>
+                    </ul>
+                    
+                    <div class="yurt-pricing">
+                        <h3 data-ru="Цены:" data-en="Prices:">Цены:</h3>
+                        <div class="price-cards">
+                            <div class="price-card">
+                                <h4 data-ru="1 человек" data-en="1 person">1 человек</h4>
+                                <p class="price">1500 <span data-ru="сом/ночь" data-en="som/night">сом/ночь</span></p>
+                            </div>
+                            <div class="price-card featured">
+                                <h4 data-ru="2 человека" data-en="2 persons">2 человека</h4>
+                                <p class="price">2500 <span data-ru="сом/ночь" data-en="som/night">сом/ночь</span></p>
+                            </div>
+                            <div class="price-card">
+                                <h4 data-ru="Семья (3-5)" data-en="Family (3-5)">Семья (3-5)</h4>
+                                <p class="price">4000 <span data-ru="сом/ночь" data-en="som/night">сом/ночь</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-ru="Как нас найти" data-en="How to Find Us">Как нас найти</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">&#128205;</div>
+                        <h3 data-ru="Адрес" data-en="Address">Адрес</h3>
+                        <p data-ru="Кыргызстан, Иссык-Кульская область,<br>Тюпский район, рядом с Каркырой<br>(трасса на погранпереход Каркыра)" data-en="Kyrgyzstan, Issyk-Kul region,<br>Tyup district, near Karkyra<br>(road to Karkyra border crossing)">Кыргызстан, Иссык-Кульская область,<br>Тюпский район, рядом с Каркырой<br>(трасса на погранпереход Каркыра)</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">&#128222;</div>
+                        <h3 data-ru="Телефон" data-en="Phone">Телефон</h3>
+                        <p>+996 XXX XXX XXX</p>
+                        <p class="contact-note" data-ru="WhatsApp доступен" data-en="WhatsApp available">WhatsApp доступен</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">&#128340;</div>
+                        <h3 data-ru="Часы работы" data-en="Working Hours">Часы работы</h3>
+                        <p data-ru="Кафе: 7:00 — 22:00 (ежедневно)<br>Магазин: 7:00 — 23:00<br>Юрта: круглосуточно" data-en="Cafe: 7:00 AM — 10:00 PM (daily)<br>Shop: 7:00 AM — 11:00 PM<br>Yurt: 24/7">Кафе: 7:00 — 22:00 (ежедневно)<br>Магазин: 7:00 — 23:00<br>Юрта: круглосуточно</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d92536.52855869068!2d78.5!3d42.85!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f5777c7e5cf4fff%3A0x1a1a1a1a1a1a1a1a!2sKarkyra%2C%20Kyrgyzstan!5e0!3m2!1sru!2skg!4v1700000000000!5m2!1sru!2skg" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0; border-radius: 12px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="directions">
+                        <h4 data-ru="&#128663; Как добраться:" data-en="&#128663; How to get here:">&#128663; Как добраться:</h4>
+                        <p data-ru="Из Каракола — 60 км на восток по трассе на Каркыру. Из Бишкека — через Балыкчы и Каракол (~450 км). Мы находимся прямо у дороги — нас легко заметить!" data-en="From Karakol — 60 km east on the road to Karkyra. From Bishkek — via Balykchy and Karakol (~450 km). We are right on the road — easy to spot!">Из Каракола — 60 км на восток по трассе на Каркыру. Из Бишкека — через Балыкчы и Каракол (~450 км). Мы находимся прямо у дороги — нас легко заметить!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">МАКА</div>
+                <p class="footer-text" data-ru="Кафе • Магазин • Юрта-Ночлег" data-en="Cafe • Shop • Yurt Stay">Кафе • Магазин • Юрта-Ночлег</p>
+                <p class="footer-text" data-ru="Каркыра, Тюпский район, Иссык-Куль, Кыргызстан" data-en="Karkyra, Tyup district, Issyk-Kul, Kyrgyzstan">Каркыра, Тюпский район, Иссык-Куль, Кыргызстан</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 МАКА. <span data-ru="Все права защищены." data-en="All rights reserved.">Все права защищены.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
